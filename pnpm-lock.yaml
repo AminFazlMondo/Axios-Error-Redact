@@ -52,8 +52,8 @@ importers:
         specifier: ^10.8.2
         version: 10.8.2
       projen:
-        specifier: ^0.105.21
-        version: 0.105.21(constructs@10.8.1)
+        specifier: ^0.105.24
+        version: 0.105.24(constructs@10.8.1)
       testcontainers:
         specifier: ^10.28.0
         version: 10.28.0
@@ -1812,8 +1812,8 @@ packages:
     resolution: {integrity: sha512-cdGef/drWFoydD1JsMzuFf8100nZl+GT+yacc2bEced5f9Rjk4z+WtFUTBu9PhOi9j/jfmBPu0mMEY4wIdAF8A==}
     engines: {node: '>= 0.6.0'}
 
-  projen@0.105.21:
-    resolution: {integrity: sha512-gLChKeD+talpwt7vnuUSh/xxwksez3I14kTaWIyPrsScjXGkl3ZeYvuHgrcNITHajzxsgDbaWfz0YZN6KzWeXg==}
+  projen@0.105.24:
+    resolution: {integrity: sha512-gFjPiT/2lWNp6zgViKv27NZnKSlwfJjnCADIJjQKY6zfbJ2NL7+ON8IRtYgHKF9ZW4zdR8H5whkTeC9T2MnTmw==}
     engines: {node: '>= 22.13.0'}
     hasBin: true
     peerDependencies:
@@ -4222,7 +4222,7 @@ snapshots:
 
   process@0.11.10: {}
 
-  projen@0.105.21(constructs@10.8.1):
+  projen@0.105.24(constructs@10.8.1):
     dependencies:
       constructs: 10.8.1
 
